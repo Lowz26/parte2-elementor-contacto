@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto Empresarial | Bloque Personalizado Leasein</title>
+  <link rel="stylesheet" href="./assets/css/contact-block.css" />
+</head>
+<body class="lsn-demo-page">
+  <!--
+    =====================================================================
+    BLOQUE PERSONALIZADO ESTILO ELEMENTOR (HTML + CSS + JS PURO)
+    Para insertar en WordPress/Elementor:
+    1. Copiar este <section class="lsn-contact-block"> en un widget HTML.
+    2. Encolar o incluir contact-block.css y contact-block.js.
+    3. Configurar data-endpoint con la URL del endpoint PHP si difiere.
+    =====================================================================
+  -->
+  <section
+    class="lsn-contact-block"
+    id="leasein-contact-block"
+    aria-labelledby="lsn-contact-title"
+  >
+    <div class="lsn-container">
+      <div class="lsn-card">
+        <aside class="lsn-info-panel">
+          <span class="lsn-eyebrow">Bloque Elementor Personalizado</span>
+          <h1 class="lsn-heading" id="lsn-contact-title">
+            Equipamiento tecnológico a medida para tu empresa
+          </h1>
+          <p class="lsn-lead">
+            Cuéntanos qué equipos necesita tu equipo de trabajo y un especialista de Leasein te responderá con una propuesta de alquiler flexible.
+          </p>
+
+          <ul class="lsn-benefits">
+            <li class="lsn-benefit-item">
+              <span class="lsn-benefit-dot" aria-hidden="true"></span>
+              <span>Laptops, workstations y monitores corporativos listos para operar.</span>
+            </li>
+            <li class="lsn-benefit-item">
+              <span class="lsn-benefit-dot" aria-hidden="true"></span>
+              <span>Validación inmediata de formulario sin recargar la página.</span>
+            </li>
+            <li class="lsn-benefit-item">
+              <span class="lsn-benefit-dot" aria-hidden="true"></span>
+              <span>Registro seguro y persistente en base de datos MySQL vía PHP PDO.</span>
+            </li>
+          </ul>
+
+          <div class="lsn-meta-note">
+            Horario de atención: Lunes a Viernes, 9:00 a.m. – 6:00 p.m.
+          </div>
+        </aside>
+
+        <div class="lsn-form-panel">
+          <form
+            id="lsn-contact-form"
+            class="lsn-form"
+            data-endpoint="./api/contacto.php"
+            novalidate
+          >
+            <div class="lsn-field" data-field="nombre">
+              <label class="lsn-label" for="lsn-nombre">
+                Nombre <span class="lsn-required" aria-hidden="true">*</span>
+              </label>
+              <input
+                class="lsn-input"
+                id="lsn-nombre"
+                name="nombre"
+                type="text"
+                autocomplete="name"
+                placeholder="Ej. María Fernanda López"
+                aria-describedby="lsn-nombre-error"
+                required
+              />
+              <p class="lsn-error-text" id="lsn-nombre-error" role="status"></p>
+            </div>
+
+            <div class="lsn-field" data-field="email">
+              <label class="lsn-label" for="lsn-email">
+                Email <span class="lsn-required" aria-hidden="true">*</span>
+              </label>
+              <input
+                class="lsn-input"
+                id="lsn-email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                placeholder="nombre@empresa.com"
+                aria-describedby="lsn-email-error"
+                required
+              />
+              <p class="lsn-error-text" id="lsn-email-error" role="status"></p>
+            </div>
+
+            <div class="lsn-field lsn-field--message" data-field="mensaje">
+              <div class="lsn-label-row">
+                <label class="lsn-label" for="lsn-mensaje">
+                  Mensaje <span class="lsn-required" aria-hidden="true">*</span>
+                </label>
+
+                <div
+                  class="lsn-floating-tip"
+                  id="lsn-sensitive-tooltip"
+                  role="tooltip"
+                  aria-hidden="true"
+                >
+                  <span class="lsn-tip-icon" aria-hidden="true">!</span>
+                  <span>No compartas datos sensibles</span>
+                </div>
+              </div>
+
+              <textarea
+                class="lsn-textarea"
+                id="lsn-mensaje"
+                name="mensaje"
+                rows="4"
+                placeholder="Indícanos cantidad de equipos, ciudad de entrega o plazo estimado..."
+                aria-describedby="lsn-sensitive-tooltip lsn-mensaje-error"
+                required
+              ></textarea>
+              <p class="lsn-error-text" id="lsn-mensaje-error" role="status"></p>
+            </div>
+
+            <div
+              id="lsn-form-feedback"
+              class="lsn-feedback"
+              role="alert"
+              aria-live="polite"
+              hidden
+            ></div>
+
+            <button class="lsn-submit-btn" id="lsn-submit-btn" type="submit">
+              <span class="lsn-btn-text">Enviar</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="./assets/js/contact-block.js" defer></script>
+</body>
+</html>
