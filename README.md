@@ -4,7 +4,7 @@ Sección de contacto autocontenida diseñada como bloque personalizado insertabl
 
 ## Enlace del proyecto
 
-- **Aplicación desplegada (Render):** _Pendiente de completar tras despliegue_
+- **Aplicación desplegada (Render):** https://leasein-elementor-contacto.onrender.com
 
 ---
 
