@@ -66,7 +66,7 @@ Verifica conectividad real con MySQL (`{ "status": "ok", "database": "connected"
 
 1. Clona el repositorio y entra al directorio:
    ```bash
-   git clone <URL_DE_TU_REPO>
+   git clone https://github.com/Lowz26/parte2-elementor-contacto.git
    cd parte2-elementor-contacto
    ```
 2. Levanta MySQL 8 y PHP Apache:
