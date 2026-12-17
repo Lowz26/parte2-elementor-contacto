@@ -108,13 +108,16 @@
       if (value.length < 2) {
         return 'Ingresa al menos 2 caracteres para tu nombre.';
       }
+      if (value.length > 120) {
+        return 'El nombre no puede superar los 120 caracteres.';
+      }
     }
 
     if (fieldKey === 'email') {
       if (!value) {
         return 'El correo electrónico es obligatorio.';
       }
-      if (!EMAIL_REGEX.test(value)) {
+      if (value.length > 180 || !EMAIL_REGEX.test(value)) {
         return 'Ingresa un correo electrónico con formato válido.';
       }
     }
@@ -122,6 +125,9 @@
     if (fieldKey === 'mensaje') {
       if (!value) {
         return 'El mensaje no puede estar vacío.';
+      }
+      if (value.length > 2000) {
+        return 'El mensaje no puede superar los 2000 caracteres.';
       }
     }
 
